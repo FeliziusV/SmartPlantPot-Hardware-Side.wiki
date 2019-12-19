@@ -17,3 +17,5 @@ The Raspberry Pi is a single-board computer and is the main component of the sys
 
 ### Required Software installed on the Raspberry Pi
 * [Raspbian](https://www.raspberrypi.org/downloads/raspbian/): Raspbian is the official supported operating system for the Raspberry Pi. It is a Linux Debian-based operating system and for the project, the desktop version of Raspbian Buster (version September 2019) has been used. 
+
+* [Python 3](https://www.python.org/downloads/): On the Raspberry Pi a python script reads the sensor data, takes the pictures and sends the data to the server. For this, Python 3 needs to be installed on the Raspberry Pi.
