@@ -25,7 +25,7 @@ For the SmartPod.py script, some Python Packages need to be installed:
      PySerial is a module that encapsulates the access for the serial port in order to receive Sensor data from the 
      Arduino.
 
-     * [Picamera] (https://picamera.readthedocs.io/en/release-1.13/): Picamera is a package that provides a pure Python 
+     * [Picamera](https://picamera.readthedocs.io/en/release-1.13/): Picamera is a package that provides a pure Python 
      interface to the Raspberry Pi camera.
 
-* [Arduino IDE] (https://www.arduino.cc/en/Main/Software): The Arduino IDE is software to develop and upload Scripts to the Arduino. Before using the SmpartPod Arduino Script the following libraries need to be installed with the Arduino Libary Manager:
+* [Arduino IDE](https://www.arduino.cc/en/Main/Software): The Arduino IDE is software to develop and upload Scripts to the Arduino. Before using the SmpartPod Arduino Script the following libraries need to be installed with the Arduino Libary Manager:
