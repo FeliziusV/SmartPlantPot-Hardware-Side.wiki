@@ -14,3 +14,6 @@ The Hardware Side of the SmartPod system consists of a Raspberry Pi, an Arduino 
 ## Raspberry Pi
 The Raspberry Pi is a single-board computer and is the main component of the system. The main task of this component is to process and send the collecting data to the server. Furthermore, the Raspberry Pi takes every 5 minutes with the help of an external camera an image. For this project, the [Raspberry Pi 3 Model B+](https://www.raspberrypi.org/products/raspberry-pi-3-model-b-plus/)  has been used. Important to mention is that the Raspberry Pi needs to be connected permanently to the internet. 
 ![](https://github.com/FeliziusV/SmartPod-Hardware-Side/blob/master/Wiki/images/IMG_1804.jpg)
+
+### Required Software on the Raspberry Pi
+* [Raspbian](https://www.raspberrypi.org/downloads/raspbian/): Raspbian is the official supported operating system for the Raspberry Pi. It is a Linux Debian-based operating system and for the project, the desktop version of Raspbian Buster (version September 2019) has been used. 
