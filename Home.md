@@ -76,14 +76,30 @@ The Arduino needs to be connected to the Raspberry with the help of a USB to Mic
 
 The red sensor itself needs to be put inside the soil of the plant. Important is that the wires on the sensor are fully covered for accurate data.
 
-![](https://github.com/FeliziusV/SmartPod-Hardware-Side/blob/master/Wiki/images/IMG_1809.jpg)
+![](https://github.com/FeliziusV/SmartPod-Hardware-Side/blob/master/Wiki/images/IMG_18012.jpg)
 
 
 The sensor needs to be connected on the Board as followed:
 
 * "+" to 5V
 * "-" to GND
-* S to A0 (Alalog Input 0)
+* S to A0 (Analog Input 0)
+
+### Step 5: Connect the DHT 11 Temperature and Humidity Sensor:
+
+The Temperature and Humidity Sensor should be placed near the plant. 
+The sensor needs to be connected on the Board as followed:
+
+* "+" to 5V
+* "-" to GND
+* out to Digital (PWM~) 2
+
+note: the Arduino Leonardo is only equipped with only one 5V output. So the 5V output needs to be split with the help of a breadboard. 
+
+![](https://github.com/FeliziusV/SmartPod-Hardware-Side/blob/master/Wiki/images/IMG_18013.jpg)
+
+
+
 
 
 
