@@ -47,3 +47,7 @@ Is a 5MP [camera](https://www.raspberrypi.org/documentation/hardware/camera/) th
 
 ![](https://github.com/FeliziusV/SmartPod-Hardware-Side/blob/master/Wiki/images/IMG_1805.jpg)
 
+## [Iduino Water Sensor (SE045)](https://asset.conrad.com/media10/add/160267/c1/-/en/001485323DS01/datenblatt-1485323-iduino-feuchte-sensor-modul-1-st-se045.pdf):It is an analog water sensor, that is able to detect water or other fluid covers the wire area or not. 
+
+![](https://github.com/FeliziusV/SmartPod-Hardware-Side/blob/master/Wiki/images/IMG_1801.jpg)
+
