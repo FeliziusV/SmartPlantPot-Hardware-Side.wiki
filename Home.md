@@ -13,6 +13,7 @@ The Hardware Side of the SmartPod system consists of a Raspberry Pi, an Arduino 
 
 ## Raspberry Pi
 The Raspberry Pi is a single-board computer and is the main component of the system. The main task of this component is to process and send the collecting data to the server. Furthermore, the Raspberry Pi takes every 5 minutes with the help of an external camera an image. For this project, the [Raspberry Pi 3 Model B+](https://www.raspberrypi.org/products/raspberry-pi-3-model-b-plus/)  has been used. Important to mention is that the Raspberry Pi needs to be connected permanently to the internet. 
+
 ![](https://github.com/FeliziusV/SmartPod-Hardware-Side/blob/master/Wiki/images/IMG_1804.jpg)
 
 ### Required Software installed on the Raspberry Pi
@@ -38,5 +39,6 @@ For the SmartPod.py script, some Python Packages need to be installed:
      * DHT sensor library
 ## Arduino Leonardo:
 The [Arduino Leonardo](https://www.arduino.cc/en/Main/Arduino_BoardLeonardo) is a  microcontroller and is connected via USB to the Raspberry Pi. On the board, a liquid sensor and a humidity/temperature sensor are connected. The main task of the controller is to transfer the data received from the sensors to the Raspberry.
+
 ![](https://github.com/FeliziusV/SmartPod-Hardware-Side/blob/master/Wiki/images/IMG_1798.jpg)
  
