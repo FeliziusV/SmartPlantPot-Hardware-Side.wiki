@@ -36,3 +36,5 @@ For the SmartPod.py script, some Python Packages need to be installed:
      * Adafruit Unified Sensor
 
      * DHT sensor library
+## Arduino Leonardo:
+The [Arduino Leonardo](https://www.arduino.cc/en/Main/Arduino_BoardLeonardo) is a  microcontroller and is connected via USB to the Raspberry Pi. On the board, a liquid sensor and a humidity/temperature sensor are connected. The main task of the controller is to transfer the data received from the sensors to the Raspberry. 
