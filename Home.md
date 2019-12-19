@@ -81,8 +81,8 @@ The red sensor itself needs to be put inside the soil of the plant. Important is
 
 The sensor needs to be connected on the Board as followed:
 
-* + to 5V
-* - to GND
+* "+" to 5V
+* "-" to GND
 * S to A0 (Alalog Input 0)
 
 
