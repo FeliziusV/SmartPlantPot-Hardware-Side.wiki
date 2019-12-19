@@ -18,6 +18,7 @@ The Raspberry Pi is a single-board computer and is the main component of the sys
 ### Required Software installed on the Raspberry Pi
 * [Raspbian](https://www.raspberrypi.org/downloads/raspbian/): Raspbian is the official supported operating system for the Raspberry Pi. It is a Linux Debian-based operating system and for the project, the desktop version of Raspbian Buster (version September 2019) has been used. 
 
+
 * [Python 3](https://www.python.org/downloads/): On the Raspberry Pi a python script reads the sensor data, takes the pictures and sends the data to the server. For this, Python 3 needs to be installed on the Raspberry Pi.
 For the SmartPod.py script, some Python Packages need to be installed:
 
@@ -29,3 +30,7 @@ For the SmartPod.py script, some Python Packages need to be installed:
      interface to the Raspberry Pi camera.
 
 * [Arduino IDE](https://www.arduino.cc/en/Main/Software): The Arduino IDE is software to develop and upload Scripts to the Arduino. Before using the SmpartPod Arduino Script the following libraries need to be installed with the Arduino Libary Manager:
+
+     *Adafruit Circuit Playground
+     *Adafruit Unified Sensor
+     *DHT sensor library
