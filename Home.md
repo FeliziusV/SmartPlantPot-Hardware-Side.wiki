@@ -19,3 +19,9 @@ The Raspberry Pi is a single-board computer and is the main component of the sys
 * [Raspbian](https://www.raspberrypi.org/downloads/raspbian/): Raspbian is the official supported operating system for the Raspberry Pi. It is a Linux Debian-based operating system and for the project, the desktop version of Raspbian Buster (version September 2019) has been used. 
 
 * [Python 3](https://www.python.org/downloads/): On the Raspberry Pi a python script reads the sensor data, takes the pictures and sends the data to the server. For this, Python 3 needs to be installed on the Raspberry Pi.
+For the SmartPod.py script, some Python Packages need to be installed
+
+PySerial(https://pyserial.readthedocs.io/en/latest/shortintro.html):
+PySerial is a module that encapsulates the access for the serial port in order to receive Sensor data from the Arduino.
+
+picamera (https://picamera.readthedocs.io/en/release-1.13/): Picamera is a package that provides a pure Python interface to the Raspberry Pi camera.
