@@ -59,4 +59,14 @@ Is a [digital sensor](https://components101.com/dht11-temperature-sensor
 
 ![](https://github.com/FeliziusV/SmartPod-Hardware-Side/blob/master/Wiki/images/IMG_1803.jpg)
 
+##Setup Tutorial:
+
+Before starting the setup make sure that each of the above-listed components are installed on the Raspberry Pi otherwise the system will not work properly. 
+
+###Step 1: connect and set up the camera
+After the Raspberry Pi is set up with all the necessary software the camera should be connected on the board. Important to mention is that the camera needs to be enabled in the Raspberry Pi system setting. This tutorial can be followed to setUp the Camera. Then the camera should be fixed in order to focus on the plant that is going to be managed with the system.
+
+![](https://github.com/FeliziusV/SmartPod-Hardware-Side/blob/master/Wiki/images/IMG_1809.jpg)
+
+
 
