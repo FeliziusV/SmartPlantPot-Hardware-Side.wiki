@@ -64,9 +64,28 @@ Is a [digital sensor](https://components101.com/dht11-temperature-sensor
 Before starting the setup make sure that each of the above-listed components are installed on the Raspberry Pi otherwise the system will not work properly. 
 
 ### Step 1: connect and set up the camera
-After the Raspberry Pi is set up with all the necessary software the camera should be connected on the board. Important to mention is that the camera needs to be enabled in the Raspberry Pi system setting. [This tutorial can be followed to setUp the Camera](https://thepihut.com/blogs/raspberry-pi-tutorials/16021420-how-to-install-use-the-raspberry-pi-camera). Then the camera should be fixed in order to focus on the plant that is going to be managed with the system.
+After the Raspberry Pi is set up with all the necessary software the camera should be connected on the board. Important to mention is that the camera needs to be enabled in the Raspberry Pi system setting. [This tutorial can be followed to set up the Camera](https://thepihut.com/blogs/raspberry-pi-tutorials/16021420-how-to-install-use-the-raspberry-pi-camera). Then the camera should be fixed in order to focus on the plant that is going to be managed with the system.
 
 ![](https://github.com/FeliziusV/SmartPod-Hardware-Side/blob/master/Wiki/images/IMG_1809.jpg)
+
+### Step 2: setup the Arduino
+
+The Arduino needs to be connected to the Raspberry with the help of a USB to Micro USB cable. If the red LED of the Arduino flashes the Arduino is ready to use. 
+
+### Step 4: Connect the Water Sensor:
+
+The red sensor itself needs to be put inside the soil of the plant. Important is that the wires on the sensor are fully covered for accurate data.
+
+![](https://github.com/FeliziusV/SmartPod-Hardware-Side/blob/master/Wiki/images/IMG_1809.jpg)
+
+
+The sensor needs to be connected on the Board as followed:
+
+* + to 5V
+* - to GND
+* S to A0 (Alalog Input 0)
+
+
 
 
 
