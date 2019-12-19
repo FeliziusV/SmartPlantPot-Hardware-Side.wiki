@@ -6,7 +6,7 @@ The Hardware Side of the SmartPod system consists of a Raspberry Pi, an Arduino 
 ## The Hardware Side consists of the following components:
 
 * Raspberry Pi
-*Arduino Leonardo
-*Raspberry Pi Camera Module v1
-*Iduino Water Sensor (SE045)
-*DHT 11 Temperature and Humidity Sensor
+* Arduino Leonardo
+* Raspberry Pi Camera Module v1
+* Iduino Water Sensor (SE045)
+* DHT 11 Temperature and Humidity Sensor
