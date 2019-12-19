@@ -10,3 +10,6 @@ The Hardware Side of the SmartPod system consists of a Raspberry Pi, an Arduino 
 * Raspberry Pi Camera Module v1
 * Iduino Water Sensor (SE045)
 * DHT 11 Temperature and Humidity Sensor
+
+## Raspberry Pi
+The Raspberry Pi is a single-board computer and is the main component of the system. The main task of this component is to process and send the collecting data to the server. Furthermore, the Raspberry Pi takes every 5 minutes with the help of an external camera an image. For this project, the [Raspberry Pi 3 Model B+](https://www.raspberrypi.org/products/raspberry-pi-3-model-b-plus/)  has been used. Important to mention is that the Raspberry Pi needs to be connected permanently to the internet. 
