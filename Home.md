@@ -42,3 +42,7 @@ The [Arduino Leonardo](https://www.arduino.cc/en/Main/Arduino_BoardLeonardo) is 
 
 ![](https://github.com/FeliziusV/SmartPod-Hardware-Side/blob/master/Wiki/images/IMG_1798.jpg)
  
+##Raspberry Pi Camera Module v1: Is a 5MP [camera](https://www.raspberrypi.org/documentation/hardware/camera/) that is connected on the Raspberry Pi.
+
+![](https://github.com/FeliziusV/SmartPod-Hardware-Side/blob/master/Wiki/images/IMG_1805.jpg)
+
