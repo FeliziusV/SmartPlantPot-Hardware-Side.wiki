@@ -32,5 +32,7 @@ For the SmartPod.py script, some Python Packages need to be installed:
 * [Arduino IDE](https://www.arduino.cc/en/Main/Software): The Arduino IDE is software to develop and upload Scripts to the Arduino. Before using the SmpartPod Arduino Script the following libraries need to be installed with the Arduino Libary Manager:
 
      * Adafruit Circuit Playground
+
      * Adafruit Unified Sensor
+
      * DHT sensor library
