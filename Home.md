@@ -57,6 +57,6 @@ It is an [analog water sensor](https://asset.conrad.com/media10/add/160267/c1/-/
 Is a [digital sensor](https://components101.com/dht11-temperature-sensor
 ) that can measure temperature from 0°C to 50°C and humidity from 20% to 90%.
 
-![](https://github.com/FeliziusV/SmartPod-Hardware-Side/blob/master/Wiki/images/IMG_1805.jpg)
+![](https://github.com/FeliziusV/SmartPod-Hardware-Side/blob/master/Wiki/images/IMG_1803.jpg)
 
 
