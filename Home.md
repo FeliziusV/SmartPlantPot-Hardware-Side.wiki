@@ -76,7 +76,7 @@ The Arduino needs to be connected to the Raspberry with the help of a USB to Mic
 
 The red sensor itself needs to be put inside the soil of the plant. Important is that the wires on the sensor are fully covered for accurate data.
 
-![](https://github.com/FeliziusV/SmartPod-Hardware-Side/blob/master/Wiki/images/IMG_18012.jpg)
+![](https://github.com/FeliziusV/SmartPod-Hardware-Side/blob/master/Wiki/images/IMG_1812.jpg)
 
 
 The sensor needs to be connected on the Board as followed:
@@ -96,7 +96,7 @@ The sensor needs to be connected on the Board as followed:
 
 note: the Arduino Leonardo is only equipped with only one 5V output. So the 5V output needs to be split with the help of a breadboard. 
 
-![](https://github.com/FeliziusV/SmartPod-Hardware-Side/blob/master/Wiki/images/IMG_18013.jpg)
+![](https://github.com/FeliziusV/SmartPod-Hardware-Side/blob/master/Wiki/images/IMG_1813.jpg)
 
 
 
