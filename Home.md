@@ -68,7 +68,7 @@ It is a [digital sensor](https://components101.com/dht11-temperature-sensor
 
 ## Setup Tutorial:
 
-Before starting the setup make sure that each of the [above-listed components](#Required-Software-installed-on-the Raspberry-Pi) are installed on the Raspberry Pi otherwise the system will not work properly. 
+Before starting the setup make sure that each of the [above-listed components](#Required-Software-installed-on-the-Raspberry-Pi) are installed on the Raspberry Pi otherwise the system will not work properly. 
 
 ### Step 1: Connect and set up the camera
 After the Raspberry Pi is set up with all the necessary software the camera should be connected on the board. Important to mention is that the camera needs to be enabled in the Raspberry Pi system setting. [This tutorial can be followed to set up the Camera](https://thepihut.com/blogs/raspberry-pi-tutorials/16021420-how-to-install-use-the-raspberry-pi-camera). Then the camera should be fixed in order to focus on the plant that is going to be monitored with the system.
