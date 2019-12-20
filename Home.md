@@ -13,7 +13,7 @@ the Server-Side collects every 5 minutes the following data:
 
 ## The Hardware Side consists of the following components:
 
-* [Raspberry Pi}(##Raspberry Pi)
+* [Raspberry Pi](##Raspberry Pi)
 * Arduino Leonardo
 * Raspberry Pi Camera Module v1
 * Iduino Water Sensor (SE045)
