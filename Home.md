@@ -1,8 +1,15 @@
 # The SmartPod Hardware-Side:
 
-The Hardware Side of the SmartPod system consists of a Raspberry Pi, an Arduino microcontroller,  a camera, and sensors. The sensors are connected on the Arduino board and the Raspberry Pi sends the collected data received from the Arduino to a Server. 
+The Hardware-Side of the SmartPod system consists of a Raspberry Pi, an Arduino microcontroller,  a camera, and sensors. The sensors are connected on the Arduino board and the Raspberry Pi sends the collected data received from the Arduino to a Server. 
 
-![](https://github.com/FeliziusV/SmartPod-Hardware-Side/blob/master/Wiki/images/IMG_1799.jpg)
+![The SmartPod Hardware-Side](https://github.com/FeliziusV/SmartPod-Hardware-Side/blob/master/Wiki/images/IMG_1799.jpg)
+
+the Server-Side collects every 5 minutes the following data:
+
+* Room-temperature in Celsius
+* Air-humidity in percent
+* Soil-humidity in percent
+* Image of the plant as JPG
 
 ## The Hardware Side consists of the following components:
 
