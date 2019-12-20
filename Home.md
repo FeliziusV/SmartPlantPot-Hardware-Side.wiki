@@ -14,10 +14,10 @@ the Server-Side collects every 5 minutes the following data:
 ## The Hardware Side consists of the following components:
 
 * [Raspberry Pi](#Raspberry-Pi)
-* Arduino Leonardo
-* Raspberry Pi Camera Module v1
-* Iduino Water Sensor (SE045)
-* DHT 11 Temperature and Humidity Sensor
+* [Arduino Leonardo](#Arduino-Leonardo)
+* [Raspberry Pi Camera Module v1](#Raspberry-Pi-Camera-Module-v1)
+* [Iduino Water Sensor (SE045)](#Iduino-Water-Sensor-(SE045))
+* [DHT 11 Temperature and Humidity Sensor](#DHT-11-Temperature-and-Humidity-Sensor)
 
 ## Raspberry Pi
 The Raspberry Pi is a single-board computer and is the main component of the system. The main task of this component is to process and send the collecting data to the server. Furthermore, the Raspberry Pi takes every 5 minutes with the help of an external camera an image. For this project, the [Raspberry Pi 3 Model B+](https://www.raspberrypi.org/products/raspberry-pi-3-model-b-plus/)  has been used. Important to mention is that the Raspberry Pi needs to be connected permanently to the internet. 
@@ -45,22 +45,22 @@ For the SmartPod.py script, some Python Packages need to be installed:
      * Adafruit Unified Sensor
 
      * DHT sensor library
-## Arduino Leonardo:
+## Arduino Leonardo
 The [Arduino Leonardo](https://www.arduino.cc/en/Main/Arduino_BoardLeonardo) is a  microcontroller and is connected via USB to the Raspberry Pi. On the board, a liquid sensor and a humidity/temperature sensor are connected. The main task of the controller is to transfer the data received from the sensors to the Raspberry.
 
 ![](https://github.com/FeliziusV/SmartPod-Hardware-Side/blob/master/Wiki/images/IMG_1798.jpg)
  
-## Raspberry Pi Camera Module v1:
+## Raspberry Pi Camera Module v1
 Is a 5MP [camera](https://www.raspberrypi.org/documentation/hardware/camera/) that is connected on the Raspberry Pi.
 
 ![](https://github.com/FeliziusV/SmartPod-Hardware-Side/blob/master/Wiki/images/IMG_1805.jpg)
 
-## Iduino Water Sensor (SE045):
+## Iduino Water Sensor (SE045)
 It is an [analog water sensor](https://asset.conrad.com/media10/add/160267/c1/-/en/001485323DS01/datenblatt-1485323-iduino-feuchte-sensor-modul-1-st-se045.pdf), that is able to detect water or other fluid covers the wire area or not. 
 
 ![](https://github.com/FeliziusV/SmartPod-Hardware-Side/blob/master/Wiki/images/IMG_1801.jpg)
 
-## DHT 11 Temperature and Humidity Sensor: 
+## DHT 11 Temperature and Humidity Sensor 
 Is a [digital sensor](https://components101.com/dht11-temperature-sensor
 ) that can measure temperature from 0°C to 50°C and humidity from 20% to 90%.
 
