@@ -113,12 +113,12 @@ The "SmartPod.ino" script in the "Arduino Scripts" folder needs to be uploaded t
 ### Step 7: Edit the configuration File
 Before executing the "SmartPod.py" script the "SmartPodConfig" file in the Folder "Python Scripts"needs to be edited as followed:
 
-*serialId :  depending on on which USB port the Arduino is connect ('/dev/ttyACM1' or '/dev/ttyACM0'
-*plantId : the Id of the plant
-*serverUrl : the Url of the Server API
-*ftpUrl : The Url of the stp 
-*ftpUser : The Username of the ftp-Server
-*ftpPassword : The Password of the ftp-Server User
+* serialId :  depending on on which USB port the Arduino is connect ('/dev/ttyACM1' or '/dev/ttyACM0'
+* plantId : the Id of the plant
+* serverUrl : the Url of the Server API
+* ftpUrl : The Url of the stp 
+* ftpUser : The Username of the ftp-Server
+* ftpPassword : The Password of the ftp-Server User
 
 ### Step 8: Run the "SmartPod.py" Script
 After all the steps above the "SmartPod.py" script in the Folder "Python Scripts" can be executed. 
