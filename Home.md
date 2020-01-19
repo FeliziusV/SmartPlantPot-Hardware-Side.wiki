@@ -115,8 +115,10 @@ Before executing the "SmartPod.py" script the "SmartPodConfig" file in the Folde
 
 * serialId :  depending on on which USB port the Arduino is connect ('/dev/ttyACM1' or '/dev/ttyACM0')
 * plantId : the Id of the plant
-* serverUrl : the Url of the server api
-* ftpUrl : The Url of the stp-server 
+* serverUrlMeasurement:
+* serverUrlImage: 
+* serverUrlImageFolder : the Url of the server api
+* ftpUrl : The Url of the ftp-server 
 * ftpUser : The Username of the ftp-server
 * ftpPassword : The Password of the ftp-server User
 
